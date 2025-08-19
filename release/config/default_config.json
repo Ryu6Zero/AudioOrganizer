@@ -1,0 +1,35 @@
+{
+  "main_config": {
+    "version": "4.0.0",
+    "language": "zh_CN",
+    "theme": "default",
+    "auto_save": true,
+    "backup_enabled": true,
+    "max_backup_files": 10
+  },
+  "audio_config": {
+    "source_directory": "D:\\AI制作\\脚本用音频",
+    "output_directory": "D:\\AI制作\\输出音频",
+    "interval_strategy": {
+      "female_first": "short",
+      "male_first": "short",
+      "chinese": "short",
+      "female_second": "short",
+      "male_second": "long"
+    },
+    "processing_mode": "auto",
+    "default_count": 30,
+    "file_naming_pattern": "{sequence:05d}-{type}({audio_type}).mp3"
+  },
+  "subtitle_config": {
+    "input_directory": "",
+    "output_directory": "",
+    "base_srt_file": "",
+    "content_srt_file": "",
+    "content_text_file": "",
+    "output_format": "srt",
+    "encoding": "utf-8",
+    "include_timestamps": true,
+    "auto_numbering": true
+  }
+} 
